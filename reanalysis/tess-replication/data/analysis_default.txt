@@ -1,0 +1,100 @@
+accepted 65 events (prim 34, sec 31); matched to paper: 61 of 61
+  mine-paper primary: median -0.52 min, rms 4.71, median|d|/err 1.17
+  mine-paper secondary: median +0.43 min, rms 7.70, median|d|/err 2.18
+    S18 sec 1792.5393 mine-paper  +2.10 +- 2.07 min
+    S18 pri 1793.8617 mine-paper  +1.44 +- 0.81 min
+    S18 sec 1795.2632 mine-paper  -4.20 +- 2.56 min
+    S18 pri 1796.5884 mine-paper  -1.97 +- 0.75 min
+    S18 sec 1797.9886 mine-paper  -0.19 +- 2.43 min
+    S18 pri 1799.3141 mine-paper  -1.22 +- 1.19 min
+    S18 sec 1800.7138 mine-paper  -7.72 +- 2.07 min
+    S18 pri 1802.0509 mine-paper -25.61 +- 2.94 min
+    S18 pri 1804.7640 mine-paper  -2.72 +- 0.72 min
+    S18 sec 1806.1609 mine-paper  -4.16 +- 2.84 min
+    S18 pri 1807.4862 mine-paper  -0.46 +- 0.73 min
+    S18 sec 1808.8739 mine-paper +15.03 +- 2.06 min
+    S18 pri 1810.2114 mine-paper  -0.75 +- 0.99 min
+    S18 sec 1811.6016 mine-paper +13.02 +- 2.42 min
+    S18 pri 1812.9400 mine-paper  -4.97 +- 0.79 min
+    S18 sec 1814.3316 mine-paper  +5.09 +- 3.07 min
+    S58 pri 2883.6642 mine-paper  +0.22 +- 0.68 min
+    S58 sec 2885.0375 mine-paper  -7.30 +- 1.78 min
+    S58 pri 2886.3879 mine-paper  +1.42 +- 0.59 min
+    S58 sec 2887.7578 mine-paper  +0.43 +- 1.87 min
+    S58 pri 2889.1151 mine-paper  +0.08 +- 0.71 min
+    S58 sec 2890.4812 mine-paper  -1.26 +- 1.70 min
+    S58 pri 2891.8408 mine-paper  -3.23 +- 0.98 min
+    S58 sec 2893.2066 mine-paper  -4.15 +- 1.84 min
+    S58 pri 2894.5641 mine-paper  -0.12 +- 0.77 min
+    S58 pri 2897.2871 mine-paper  +0.67 +- 0.76 min
+    S58 sec 2898.6639 mine-paper -10.89 +- 2.03 min
+    S58 pri 2900.0119 mine-paper  -0.23 +- 0.61 min
+    S58 sec 2901.3770 mine-paper  +2.13 +- 1.73 min
+    S58 pri 2902.7379 mine-paper  -1.19 +- 0.66 min
+    S58 sec 2904.1029 mine-paper  -2.15 +- 1.74 min
+    S58 pri 2905.4614 mine-paper  -1.02 +- 0.64 min
+    S58 sec 2906.8204 mine-paper  +8.64 +- 1.82 min
+    S58 pri 2908.1872 mine-paper  -2.45 +- 0.69 min
+    S58 sec 2909.5478 mine-paper  +3.53 +- 1.78 min
+    S85 pri 3611.1086 mine-paper  +2.47 +- 0.81 min
+    S85 sec 3612.4424 mine-paper +16.30 +- 2.73 min
+    S85 pri 3613.8333 mine-paper  +0.18 +- 0.75 min
+    S85 sec 3615.1847 mine-paper  -6.95 +- 1.95 min
+    S85 pri 3616.5561 mine-paper  +4.32 +- 1.08 min
+    S85 sec 3617.9072 mine-paper  -5.56 +- 2.10 min
+    S85 pri 3619.2824 mine-paper  -0.48 +- 0.75 min
+    S85 sec 3620.6256 mine-paper  +1.87 +- 2.17 min
+    S85 pri 3622.0068 mine-paper  +0.15 +- 0.71 min
+    S85 pri 3624.7324 mine-paper  -0.12 +- 1.08 min
+    S85 pri 3630.1806 mine-paper  +1.05 +- 0.66 min
+    S85 sec 3631.5290 mine-paper  -4.55 +- 2.29 min
+    S85 pri 3632.9056 mine-paper  -0.02 +- 0.77 min
+    S85 sec 3634.2502 mine-paper  +3.04 +- 2.31 min
+    S85 pri 3635.6310 mine-paper  -0.57 +- 0.74 min
+    S86 sec 3636.9776 mine-paper -11.08 +- 3.51 min
+    S86 pri 3641.0817 mine-paper  -2.57 +- 1.30 min
+    S86 pri 3643.8059 mine-paper  -2.89 +- 1.37 min
+    S86 sec 3645.1444 mine-paper  +6.89 +- 2.76 min
+    S86 pri 3646.5288 mine-paper  -0.84 +- 0.94 min
+    S86 sec 3647.8716 mine-paper  +0.54 +- 2.99 min
+    S86 pri 3649.2543 mine-paper  -1.98 +- 1.17 min
+    S86 sec 3650.6039 mine-paper -11.47 +- 3.20 min
+    S86 sec 3653.3040 mine-paper +15.28 +- 4.74 min
+    S86 pri 3660.1525 mine-paper  -4.04 +- 1.03 min
+    S86 sec 3661.4897 mine-paper  +1.64 +- 2.84 min
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +51.7+-1.0, 8.8/6, +0.05+-0.15 | 6, +51.9+-1.0, 3.4/5, -0.02+-0.17 | +50.9 -> +52.4; median pair +52.1, median triplet +51.3
+     pair sec@1795.260:  +50.9 +- 2.7
+     pair sec@1797.988:  +56.4 +- 2.5
+     pair sec@1800.708:  +47.4 +- 2.4
+     pair sec@1806.158:  +48.4 +- 2.9
+     pair sec@1808.884:  +52.1 +- 2.2
+     pair sec@1811.611:  +54.0 +- 2.6
+     pair sec@1814.335:  +52.4 +- 3.2
+S58 | 9, +5.9+-0.6, 14.4/8, -0.17+-0.08 | 8, +6.1+-0.7, 10.9/7, -0.14+-0.09 | +8.5 -> +3.7; median pair +5.1, median triplet +5.4
+     pair sec@2885.032:   +8.5 +- 1.9
+     pair sec@2887.758:  +10.0 +- 2.0
+     pair sec@2890.480:   +4.2 +- 1.8
+     pair sec@2893.204:   +4.2 +- 2.1
+     pair sec@2898.656:   +9.4 +- 2.2
+     pair sec@2901.378:   +6.4 +- 1.8
+     pair sec@2904.101:   +3.0 +- 1.9
+     pair sec@2906.826:   +5.1 +- 1.9
+     pair sec@2909.550:   +3.7 +- 1.9
+S85 | 7, -25.2+-0.9, 7.0/6, +0.03+-0.12 | 6, -24.6+-0.9, 1.4/5, +0.05+-0.12 | -27.2 -> -22.4; median pair -25.6, median triplet -25.1
+     pair sec@3612.454:  -27.2 +- 2.8
+     pair sec@3615.180:  -22.8 +- 2.1
+     pair sec@3617.903:  -25.9 +- 2.4
+     pair sec@3620.627:  -25.1 +- 2.3
+     pair sec@3626.073:  -31.4 +- 3.3
+     pair sec@3631.526:  -25.6 +- 2.4
+     pair sec@3634.252:  -22.4 +- 2.4
+S86 | 6, -27.9+-1.5, 3.8/5, -0.27+-0.22 | 4, -26.1+-1.8, 0.7/3, -0.18+-0.58 | -29.1 -> -30.4; median pair -28.4, median triplet -27.1
+     pair sec@3639.700:  -29.1 +- 5.9
+     pair sec@3645.149:  -24.4 +- 3.1
+     pair sec@3647.872:  -26.6 +- 3.1
+     pair sec@3650.596:  -27.6 +- 3.4
+     pair sec@3653.315:  -36.1 +- 6.5
+     pair sec@3661.491:  -30.4 +- 3.0
+S18-S86 change: pairs -79.5+-1.8 min; triplets -78.0+-2.0 min

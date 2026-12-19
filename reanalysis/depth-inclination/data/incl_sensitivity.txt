@@ -1,0 +1,4 @@
+k=0.5: r1=R1/a=0.150 b=0.483 i=85.84 deg J=0.44 D1=0.240  dlnD1/di = +4.9 % per deg
+k=0.7: r1=R1/a=0.140 b=0.787 i=83.67 deg J=0.38 D1=0.256  dlnD1/di = +20.3 % per deg
+k=0.9: r1=R1/a=0.130 b=0.987 i=82.62 deg J=0.39 D1=0.254  dlnD1/di = +23.7 % per deg
+k=1.0: r1=R1/a=0.130 b=1.100 i=81.78 deg J=0.42 D1=0.238  dlnD1/di = +24.1 % per deg
