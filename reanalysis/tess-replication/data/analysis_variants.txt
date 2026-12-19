@@ -1,0 +1,77 @@
+== c3x3_gg
+accepted 65 events (prim 34, sec 31); matched to paper: 61 of 61
+  mine-paper primary: median -0.68 min, rms 5.63, median|d|/err 1.04
+  mine-paper secondary: median +0.12 min, rms 7.21, median|d|/err 1.48
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +52.5+-1.5, 6.2/6, -0.14+-0.22 | 6, +52.3+-1.6, 6.2/5, -0.27+-0.26 | +52.3 -> +54.0; median pair +52.3, median triplet +52.9
+S58 | 9, +6.5+-0.9, 35.0/8, -0.37+-0.11 | 8, +6.3+-0.9, 32.2/7, -0.40+-0.12 | +8.0 -> +5.6; median pair +5.5, median triplet +4.7
+S85 | 7, -24.9+-1.2, 8.7/6, -0.02+-0.17 | 6, -23.7+-1.3, 4.3/5, +0.04+-0.16 | -29.6 -> -22.4; median pair -25.3, median triplet -23.5
+S86 | 6, -28.5+-1.7, 5.5/5, -0.35+-0.25 | 4, -26.1+-2.0, 0.5/3, -0.05+-0.67 | -30.0 -> -32.2; median pair -28.5, median triplet -26.9
+S18-S86 change: pairs -81.0+-2.3 min; triplets -78.4+-2.6 min
+== c1_gg
+accepted 65 events (prim 34, sec 31); matched to paper: 61 of 61
+  mine-paper primary: median -1.03 min, rms 4.44, median|d|/err 1.18
+  mine-paper secondary: median -0.63 min, rms 9.21, median|d|/err 2.35
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +52.7+-1.0, 6.4/6, +0.15+-0.15 | 6, +52.3+-1.0, 1.4/5, +0.02+-0.18 | +50.4 -> +57.2; median pair +52.5, median triplet +52.1
+S58 | 9, +5.2+-1.0, 11.1/8, -0.13+-0.11 | 8, +4.8+-1.0, 11.0/7, -0.23+-0.13 | +6.8 -> +6.7; median pair +6.7, median triplet +5.4
+S85 | 7, -25.7+-1.2, 8.6/6, -0.17+-0.15 | 6, -25.1+-1.2, 7.9/5, -0.17+-0.15 | -20.6 -> -23.2; median pair -24.5, median triplet -23.6
+S86 | 6, -28.3+-1.8, 4.8/5, +0.42+-0.26 | 4, -30.2+-2.1, 1.2/3, +0.20+-0.66 | -36.8 -> -23.0; median pair -29.2, median triplet -30.6
+S18-S86 change: pairs -81.0+-2.0 min; triplets -82.5+-2.4 min
+== diffw_gg
+accepted 65 events (prim 34, sec 31); matched to paper: 61 of 61
+  mine-paper primary: median -0.51 min, rms 4.90, median|d|/err 1.12
+  mine-paper secondary: median -0.29 min, rms 7.35, median|d|/err 2.07
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +52.3+-1.1, 6.2/6, +0.03+-0.16 | 6, +52.2+-1.1, 3.5/5, -0.10+-0.19 | +50.9 -> +55.7; median pair +51.1, median triplet +51.8
+S58 | 9, +6.2+-0.7, 18.9/8, -0.21+-0.08 | 8, +6.1+-0.7, 16.0/7, -0.22+-0.09 | +8.7 -> +4.6; median pair +4.6, median triplet +4.9
+S85 | 7, -25.2+-1.0, 7.2/6, -0.02+-0.13 | 6, -24.5+-1.0, 2.9/5, +0.00+-0.12 | -27.5 -> -23.2; median pair -25.7, median triplet -24.6
+S86 | 6, -28.4+-1.5, 5.5/5, -0.25+-0.22 | 4, -26.8+-1.8, 1.0/3, -0.09+-0.59 | -30.4 -> -30.6; median pair -29.1, median triplet -27.9
+S18-S86 change: pairs -80.7+-1.9 min; triplets -78.9+-2.1 min
+== diff_trap
+accepted 65 events (prim 34, sec 31); matched to paper: 61 of 61
+  mine-paper primary: median -0.61 min, rms 4.60, median|d|/err 1.30
+  mine-paper secondary: median -0.10 min, rms 7.86, median|d|/err 1.90
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +51.7+-1.0, 9.1/6, +0.07+-0.15 | 6, +52.0+-1.0, 3.2/5, +0.00+-0.17 | +50.9 -> +52.6; median pair +52.2, median triplet +51.6
+S58 | 9, +5.7+-0.7, 11.5/8, -0.12+-0.08 | 8, +5.9+-0.7, 9.8/7, -0.10+-0.10 | +8.2 -> +4.1; median pair +5.6, median triplet +5.5
+S85 | 7, -24.9+-0.9, 6.1/6, -0.06+-0.12 | 6, -24.3+-0.9, 0.7/5, -0.04+-0.12 | -26.1 -> -23.9; median pair -25.2, median triplet -24.4
+S86 | 6, -28.5+-1.5, 4.0/5, -0.31+-0.22 | 4, -26.7+-1.8, 1.0/3, -0.48+-0.58 | -26.2 -> -30.8; median pair -28.0, median triplet -26.0
+S18-S86 change: pairs -80.2+-1.8 min; triplets -78.7+-2.1 min
+== diff_gg_strict
+accepted 61 events (prim 32, sec 29); matched to paper: 61 of 61
+  mine-paper primary: median -0.52 min, rms 4.71, median|d|/err 1.21
+  mine-paper secondary: median +0.21 min, rms 7.68, median|d|/err 2.10
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +51.7+-1.0, 8.8/6, +0.05+-0.15 | 6, +51.9+-1.0, 3.4/5, -0.02+-0.17 | +50.9 -> +52.4; median pair +52.1, median triplet +51.3
+S58 | 9, +5.9+-0.6, 14.4/8, -0.17+-0.08 | 8, +6.1+-0.7, 10.9/7, -0.14+-0.09 | +8.5 -> +3.7; median pair +5.1, median triplet +5.4
+S85 | 6, -24.6+-1.0, 3.0/5, +0.07+-0.12 | 6, -24.5+-0.9, 1.5/5, +0.05+-0.12 | -27.1 -> -22.1; median pair -25.4, median triplet -25.0
+S86 | 4, -27.3+-1.5, 1.8/3, -0.31+-0.24 | 2, -25.7+-2.1, 0.5/1, +nan+-nan | -24.3 -> -30.2; median pair -27.2, median triplet -25.6
+S18-S86 change: pairs -79.0+-1.8 min; triplets -77.6+-2.3 min
+== diff_gg_h022
+accepted 64 events (prim 33, sec 31); matched to paper: 60 of 61
+  mine-paper primary: median -0.45 min, rms 4.34, median|d|/err 0.84
+  mine-paper secondary: median +0.09 min, rms 7.61, median|d|/err 1.86
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +51.7+-1.0, 6.8/6, +0.08+-0.16 | 6, +51.7+-1.0, 3.2/5, +0.03+-0.17 | +50.7 -> +53.2; median pair +52.3, median triplet +51.4
+S58 | 9, +5.9+-0.7, 19.4/8, -0.23+-0.08 | 8, +6.1+-0.7, 14.5/7, -0.21+-0.09 | +8.5 -> +3.1; median pair +5.3, median triplet +5.1
+S85 | 6, -25.3+-1.1, 4.8/5, +0.01+-0.14 | 4, -25.4+-1.3, 1.5/3, +0.13+-0.17 | -28.0 -> -21.1; median pair -26.0, median triplet -25.9
+S86 | 6, -29.3+-1.6, 2.4/5, -0.25+-0.25 | 4, -27.3+-1.8, 0.0/3, -0.08+-0.59 | -28.7 -> -31.3; median pair -28.7, median triplet -27.2
+S18-S86 change: pairs -81.0+-1.9 min; triplets -78.9+-2.1 min
+== diff_gg_h040
+accepted 65 events (prim 33, sec 32); matched to paper: 61 of 61
+  mine-paper primary: median -0.48 min, rms 4.85, median|d|/err 1.06
+  mine-paper secondary: median +0.14 min, rms 7.53, median|d|/err 1.95
+
+sector | pairs: N, wmean+-err (min), chi2/dof, slope (min/day) | triplets: N, wmean+-err, chi2/dof, slope | first->last pair
+S18 | 7, +51.5+-1.0, 7.7/6, -0.04+-0.17 | 6, +52.0+-1.1, 2.7/5, -0.08+-0.18 | +51.2 -> +49.6; median pair +51.2, median triplet +51.6
+S58 | 10, +5.6+-0.6, 19.3/9, -0.17+-0.08 | 9, +5.8+-0.6, 14.3/8, -0.14+-0.09 | +8.4 -> +2.9; median pair +4.4, median triplet +4.7
+S85 | 7, -24.9+-0.9, 5.7/6, +0.03+-0.12 | 6, -24.5+-0.9, 1.0/5, +0.05+-0.12 | -26.5 -> -22.2; median pair -25.2, median triplet -24.9
+S86 | 5, -27.0+-1.8, 0.9/4, -0.13+-0.27 | 3, -26.0+-2.1, 0.4/2, -0.01+-0.74 | -29.3 -> -29.1; median pair -27.1, median triplet -26.9
+S18-S86 change: pairs -78.5+-2.0 min; triplets -78.0+-2.3 min

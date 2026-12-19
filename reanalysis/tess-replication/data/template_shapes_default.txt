@@ -1,0 +1,16 @@
+S18 primary: template gg shape=[0.0416 2.2489] depth=0.1403
+S18 secondary: template gg shape=[0.0623 2.7279] depth=0.0536
+S58 primary: template gg shape=[0.0423 2.2874] depth=0.1717
+S58 secondary: template gg shape=[0.0625 2.8161] depth=0.0641
+S85 primary: template gg shape=[0.0422 2.3095] depth=0.1629
+S85 secondary: template gg shape=[0.0624 2.6271] depth=0.0587
+S86 primary: template gg shape=[0.0427 2.2406] depth=0.1258
+S86 secondary: template gg shape=[0.0661 2.8146] depth=0.0518
+S18 primary: template trap shape=[0.0844 0.0128] depth=0.1375
+S18 secondary: template trap shape=[0.1171 0.0236] depth=0.0539
+S58 primary: template trap shape=[0.0855 0.0127] depth=0.1694
+S58 secondary: template trap shape=[0.1146 0.0269] depth=0.0637
+S85 primary: template trap shape=[0.0843 0.0137] depth=0.1601
+S85 secondary: template trap shape=[0.1179 0.0242] depth=0.0585
+S86 primary: template trap shape=[0.085  0.0148] depth=0.1219
+S86 secondary: template trap shape=[0.117  0.0302] depth=0.0509

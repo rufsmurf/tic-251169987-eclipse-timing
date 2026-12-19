@@ -1,0 +1,8 @@
+S18 primary   nev= 8 dF=  97.8+- 5.1 e/s depth/F_Tmag=0.2476+-0.0130 sigma=0.909+-0.059 h  area(dF*sigma)=89.0
+S18 secondary nev= 8 dF=  41.8+- 1.4 e/s depth/F_Tmag=0.1057+-0.0034 sigma=1.289+-0.052 h  area(dF*sigma)=53.8
+S58 primary   nev=10 dF=  97.9+- 0.9 e/s depth/F_Tmag=0.2479+-0.0023 sigma=0.957+-0.011 h  area(dF*sigma)=93.7
+S58 secondary nev= 9 dF=  39.5+- 0.8 e/s depth/F_Tmag=0.0999+-0.0021 sigma=1.297+-0.034 h  area(dF*sigma)=51.2
+S85 primary   nev= 9 dF=  98.4+- 1.1 e/s depth/F_Tmag=0.2491+-0.0027 sigma=0.954+-0.013 h  area(dF*sigma)=93.8
+S85 secondary nev= 6 dF=  39.3+- 1.1 e/s depth/F_Tmag=0.0995+-0.0028 sigma=1.289+-0.046 h  area(dF*sigma)=50.7
+S86 primary   nev= 5 dF=  90.5+- 1.6 e/s depth/F_Tmag=0.2290+-0.0040 sigma=0.959+-0.020 h  area(dF*sigma)=86.8
+S86 secondary nev= 6 dF=  37.0+- 1.4 e/s depth/F_Tmag=0.0936+-0.0036 sigma=1.304+-0.062 h  area(dF*sigma)=48.2
