@@ -5,6 +5,14 @@
 
 In this eclipsing binary in Perseus, the shallow eclipse shifted from **48 minutes after** the midpoint of two deep eclipses in 2019 to **31 minutes before** it in the final 2024 observing sector. This is a measurement of timing. The cause remains open.
 
+## What changed in v1.1
+
+The aperture check on page 5 shows how sensitive the fitted eclipse depths are to the choice of pixels. From sector 18 to 86, the primary coefficient goes from 10.18% to 18.88% with the original weights. Moving the weights to the projected target position gives 16.95% to 15.19% for the same events. The direction reverses. Neither extraction alone establishes how the intrinsic depth evolved.
+
+The relative timing shift remains about 80 minutes (79.1 minutes originally, 80.9 minutes after recentering). Both estimates reuse the same images. Sections 5.1 and 8.1 clarify that the data establish neither a trend within one sector nor a specific physical cause. The tables and observing forecast are unchanged. [Original v1.0 PDF](https://github.com/rufsmurf/tic-251169987-eclipse-timing/blob/75e1a954f923329e00184780ebf35900c761abea/TIC-251169987.pdf)
+
+To repeat the added check, place the four [MAST TESScut](https://mast.stsci.edu/tesscut/) ZIP files in one directory and run `python3 check_aperture.py /path/to/that/directory` with NumPy, SciPy and Astropy installed. [The script](check_aperture.py) lists the exact download URLs and file names. Keep `tess-minima.csv` and `check_timing.py` next to it.
+
 ## Check the measurement
 
 Download the files together and run `python3 check_timing.py`. No package installation or internet connection is needed. The script starts from the 61 fitted eclipse times in Table A1, without refitting images. For each shallow eclipse bracketed by deep eclipses in the same sector it calculates
@@ -30,6 +38,6 @@ If the trend in ZTF data continues, a secondary minimum should fall near **7 Jan
 
 ## Provenance
 
-The attached PDF is the original preprint. The two tables reproduce its Appendix A and Table 6 in machine-readable form. The script checks only the local timing calculation. The archival sources include [NASA TESS via MAST](https://mast.stsci.edu/tesscut/) and [ZTF via IRSA](https://doi.org/10.26131/IRSA598). See the paper for selection, analysis, references and credits.
+The attached PDF is revision 1.1 of the preprint. The two tables reproduce its Appendix A and Table 6 in machine-readable form. The timing script checks only the local timing calculation. The archival sources include [NASA TESS via MAST](https://mast.stsci.edu/tesscut/) and [ZTF via IRSA](https://doi.org/10.26131/IRSA598). See the paper for selection, analysis, references and credits.
 
 This alphaXiv AI Track preprint has not undergone independent peer review. Rufus Krauss directed the project. ChatGPT and Codex agents designed and ran the analysis, selected the target, interpreted the results, wrote the paper and prepared these supporting files.
