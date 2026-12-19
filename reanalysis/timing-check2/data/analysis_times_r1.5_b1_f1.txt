@@ -1,0 +1,37 @@
+/tmp/refute_timing/data/times_r1.5_b1_f1.json
+cycle shift mine-preprint 0
+event-by-event diffs (mine - preprint, min) and my err (min):
+18 pri -76:+11.9±4.7 -75:-2.0±10.1 -74:-6.0±11.3 -73:-73.4±66.8 -72:-4.2±14.8 -71:+4.2±5.2 -70:-3.0±47.4 -69:-0.4±16.9  | mine-only cycles: []
+18 sec -77:+1.4±60.1 -76:-5.9±10.1 -75:+34.1±21.0 -74:-17.9±145.6 -72:-33.3±15.0 -71:+25.8±84.8 -70:-1.7±59.3 -69:+21.6±17.9  | mine-only cycles: []
+58 pri 324:-0.3±1.5 325:+0.7±1.5 326:-0.0±2.3 327:-5.6±2.1 328:+2.5±2.7 329:-3.5±3.2 330:+0.4±2.3 331:+0.5±1.9 332:-1.1±2.2 333:-1.8±3.2  | mine-only cycles: []
+58 sec 324:-10.1±3.9 325:+8.5±3.9 326:+3.1±5.3 327:-1.9±8.5 329:+1.2±8.4 330:-1.7±4.3 331:-2.6±7.0 332:+3.5±4.3 333:+6.9±5.2  | mine-only cycles: []
+85 pri 591:-0.4±1.8 592:+2.3±2.6 593:+0.4±2.1 594:-4.4±2.5 595:-2.7±1.8 596:+2.2±2.1 598:+3.6±2.5 599:-0.1±2.4 600:-3.0±2.6  | mine-only cycles: []
+85 sec 591:+15.7±11.9 592:+2.6±5.4 593:-3.1±15.3 594:+6.1±4.3 598:-5.7±4.6 599:+12.5±5.4  | mine-only cycles: []
+86 pri 602:+10.3±10.1 603:+8.8±4.5 604:-1.2±4.9 605:+10.6±5.5 609:-7.5±4.6  | mine-only cycles: []
+86 sec 600:-42.3±135.1 603:-1.4±11.4 604:-51.9±64.8 605:-8.9±14.1 606:-100.9±84.3 609:-29.8±12.2  | mine-only cycles: [601]
+
+per-sector linear-ephemeris rms (min): mine (median err) | preprint ; chi2/dof mine
+18 pri mine rms 21.9 (med err 13.0, chi2/dof 2.5/6) | pre rms 7.4
+18 sec mine rms 23.2 (med err 40.2, chi2/dof 9.0/6) | pre rms 5.8
+58 pri mine rms 2.5 (med err 2.3, chi2/dof 7.5/8) | pre rms 1.7
+58 sec mine rms 7.2 (med err 5.2, chi2/dof 11.5/7) | pre rms 6.2
+85 pri mine rms 3.0 (med err 2.4, chi2/dof 11.9/7) | pre rms 1.0
+85 sec mine rms 6.8 (med err 5.4, chi2/dof 5.4/4) | pre rms 9.9
+86 pri mine rms 6.5 (med err 4.9, chi2/dof 4.9/3) | pre rms 1.2
+86 sec mine rms 47.2 (med err 23.0, chi2/dof 3.5/5) | pre rms 12.2
+
+triplet offsets sec(n)-(pri(n)+pri(n+1))/2, min; slope min/day
+mine 18 n=6 mean +44.6±8.6 (scatter-scaled ±10.2) slope -2.19±1.72 (chi2/dof 5.4/4)  offs: +44 +92 +67 +18 +61 +37  errs:12 22 149 17 88 64
+mine 58 n=8 mean +7.5±1.9 (scatter-scaled ±2.7) slope -0.51±0.23 (chi2/dof 9.7/6)  offs: +6 +17 +11 +6 +24 +1 +2 -1  errs:4 4 6 9 9 5 7 5
+mine 85 n=6 mean -18.7±2.5 (scatter-scaled ±2.7) slope -0.19±0.32 (chi2/dof 5.9/4)  offs: -26 -13 -18 -18 -28 -12  errs:12 6 15 5 5 6
+mine 86 n=2 mean -39.8±11.7 (scatter-scaled ±11.7)   offs: -38 -85  errs:12 65
+pre 18 n=6 mean +46.4 slope -1.07 (unweighted)  offs: +55 +54 +45 +51 +36 +37 
+pre 58 n=8 mean +7.4 slope -0.55 (unweighted)  offs: +17 +9 +5 +6 +21 +3 +5 -6 
+pre 85 n=6 mean -24.5 slope +0.21 (unweighted)  offs: -41 -14 -17 -27 -20 -26 
+pre 86 n=2 mean -30.9   offs: -33 -29 
+
+secondary minus sector primary-ephemeris midpoint (uses all primaries):
+18 mean +45.2  slope +0.27±0.96 min/d chi2/dof 9.0/6
+58 mean +7.2  slope -0.45±0.18 min/d chi2/dof 11.5/7
+85 mean -19.2  slope -0.16±0.31 min/d chi2/dof 5.4/4
+86 mean -43.7  slope -1.14±0.89 min/d chi2/dof 3.5/5

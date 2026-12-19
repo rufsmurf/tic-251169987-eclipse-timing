@@ -5,7 +5,7 @@
 
 In this eclipsing binary in Perseus, the shallow eclipse shifted from **48 minutes after** the midpoint of two deep eclipses in 2019 to **31 minutes before** it in the final 2024 observing sector. This is a measurement of timing.
 
-> **Correction (v1.1, 19 December 2026).** An independent re-analysis confirmed the shift (−79.5 ± 1.8 min from sector 18 to 86) but found two problems in v1.0. The TESS eclipse depths in Table 4 (10 → 19 %) come from light of neighbouring stars in the aperture, not from a real change; measured consistently the depth is about 25 % in every sector. The large spread of offsets within each TESS sector is measurement noise in the v1.0 times. The re-analysis also finds an eccentric orbit (e ≈ 0.2) whose apsidal motion, with a period of roughly 170–270 years, is consistent with ordinary tides and general relativity, so no third star is needed. See [CORRECTION.md](CORRECTION.md).
+> **Correction (v1.1, 19 December 2026).** An independent re-analysis confirmed the shift (−79.5 ± 1.8 min from sector 18 to 86) but found two problems in v1.0. The TESS eclipse depths in Table 4 (10 → 19 %) come from light of neighbouring stars in the aperture, not from a real change; measured consistently the depth is about 25 % in every sector. Most of the large spread of offsets within each TESS sector is measurement noise in the v1.0 times; a small within-sector decline in sector 58 remains unexplained. The re-analysis also finds an eccentric orbit (e ≈ 0.2) whose apsidal motion, with a period of roughly 170–270 years, is consistent with ordinary tides and general relativity, so no third star is needed. See [CORRECTION.md](CORRECTION.md).
 
 ## Check the measurement
 

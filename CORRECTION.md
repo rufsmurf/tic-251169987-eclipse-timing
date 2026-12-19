@@ -2,7 +2,7 @@
 
 **Date:** 19 December 2026 · **Author:** Rufus Krauss, Project ICARUS
 
-After v1.0 was posted, an independent re-analysis of the same public TESS and ZTF data found two problems in the paper and added physical context it lacked. The re-analysis was done by AI agents (Anthropic Claude), separately from the ChatGPT/Codex pipeline that produced v1.0. Like the original, it has **not** been checked by an independent human expert. Its code and outputs are in [`reanalysis/`](reanalysis/).
+After v1.0 was posted, an independent re-analysis of the same public TESS and ZTF data found two problems in the paper (the second only partly) and added physical context it lacked. The re-analysis was done by AI agents (Anthropic Claude), separately from the ChatGPT/Codex pipeline that produced v1.0. Like the original, it has **not** been checked by an independent human expert. Its code and outputs are in [`reanalysis/`](reanalysis/).
 
 ## What still stands
 
@@ -12,15 +12,20 @@ The main result is unchanged. The secondary eclipse moves relative to the midpoi
 
 Table 4 lists primary depths of 10.2, 14.8, 14.0 and 18.9 % for sectors 18, 58, 85 and 86. These values were not discussed in v1.0, but a reader could take them as a real change in eclipse depth. **They are not.** The field is crowded at TESS resolution (21″ pixels). Gaia DR3 sources within 42″ carry about 2.3 times the target's RP flux. The brightest is 36″ away and is brighter than the target in RP. The depth relative to an aperture's total flux therefore depends on aperture size, centring and sky subtraction, and the neighbours' share of the aperture changes from sector to sector.
 
-Measured as the light lost in e⁻/s and divided by one fixed target flux, the primary depth is about 25 % in every sector: 24.8 ± 1.3, 24.8 ± 0.2, 24.9 ± 0.3 and 22.9 ± 0.4 %. The secondary is 9.4–10.6 %. ZTF, which separates the neighbours, gives the same primary depth (0.30–0.31 mag ≈ 25 %) with no significant trend from 2018 to 2025. The 8 % lower value in sector 86 is attributed to an unresolved instrumental difference (that sector uses a different CCD) and is not treated as physical.
+Measured as the light lost in e⁻/s and divided by one fixed target flux, the primary depth is about 25 % in every sector: 24.8 ± 1.3, 24.8 ± 0.2, 24.9 ± 0.3 and 22.9 ± 0.4 %. The secondary is 9.4–10.6 %. ZTF, which separates the neighbours, gives the same primary depth (0.30–0.31 mag ≈ 25 %) with no significant trend from 2018 to 2025. A second, independent check (run as an attempt to disprove this correction) found the same: it reproduces the Table 4 values (9.6, 14.2, 13.4, 18.5 %) when the aperture is centred on the whole cutout pixel instead of the star's exact position, shows that moving the aperture by half a pixel changes the depth by 10–24 percentage points, and gives an absolute primary depth of 25.3, 24.8, 25.9 and 22.9 %. It also sees a weak hint of a slight decrease in ZTF r depth (about 1 % per year, not significant), opposite in sign to Table 4. The 8 % lower value in sector 86 is attributed to an unresolved instrumental difference (that sector uses a different CCD) and is not treated as physical.
 
 The Table 4 widths (σ1, σ2) are not affected.
 
-## Correction 2: the spread of offsets within each TESS sector is measurement noise
+## Correction 2: most of the spread of offsets within each TESS sector is measurement noise
 
-Table 5 (minimum and maximum) and Table A1 show large changes of the offset within a single sector, for example from +56 to +37 min in sector 18 and from +21 to −5 min in sector 58. These are not real. The v1.0 secondary times scatter by 5–10 min rms about a straight line within each sector. The re-extraction scatters by 1.7–3.8 min, consistent with its error bars. Its sector-18 pairs are flat (slope +0.05 ± 0.15 min/day). Individual v1.0 times differ from the new ones by up to about 15 min. One v1.0 primary time (sector 18, BTJD 1802.0509) is 16 min off its own sector's linear ephemeris; the re-extraction gives 1802.0331 ± 0.002. In sector 58 a small within-sector slope of about −4 min over the sector remains at 1.5–3σ, depending on the variant, and is not claimed as real.
+Table 5 (minimum and maximum) and Table A1 show large changes of the offset within a single sector, for example from +55 to +36 min in sector 18, from +21 to −6 min in sector 58 and from −41 to −14 min in sector 85. Most of this spread is not real. Two independent re-extractions of the TESS pixels, with different apertures and templates, were run.
 
-Readers should use the sector means, not individual v1.0 times or the min/max columns. The sector means of the re-extraction (pairs, minutes) are +51.7 ± 1.0, +5.9 ± 0.6, −25.2 ± 0.9 and −27.9 ± 1.5.
+- **First re-extraction.** Its secondary times scatter by 1.7–3.8 min rms about a straight line within each sector, consistent with its error bars, against 5–10 min for the v1.0 times. Individual v1.0 times differ from it by up to about 15 min. One v1.0 primary time (sector 18, BTJD 1802.0509) is 16 min off its own sector's linear ephemeris; this re-extraction gives 1802.0331 ± 0.002.
+- **Second re-extraction** (a deliberate attempt to disprove this correction; it was stopped before its own write-up, and the numbers here were computed from its saved times). In its best aperture the secondary scatter is 4–7.5 min rms. That is lower than v1.0 in sectors 18, 85 and 86 and similar in sector 58. The extreme v1.0 values, such as −41 min in sector 85 and +36/+37 min at the end of sector 18, are not reproduced.
+
+**What remains open.** Both re-extractions find a small decline of the offset within sector 58: −0.17 ± 0.08 and −0.33 ± 0.14 min per day, about 2–2.5σ, which is roughly −4 to −8 min over the sector. The second re-extraction also finds a decline in sector 18 (about −0.4 ± 0.2 min per day), which the first does not (+0.05 ± 0.15). These slopes are about ten times faster than the long-term drift (−0.04 min per day), so an instrumental cause is more likely than a physical one, but this is not proven. A small real within-sector trend is therefore not excluded.
+
+Readers should use the sector means, not individual v1.0 times or the min/max columns. The sector means of the first re-extraction (pairs, minutes) are +51.7 ± 1.0, +5.9 ± 0.6, −25.2 ± 0.9 and −27.9 ± 1.5. The second gives +51.4 ± 2.0, +6.2 ± 2.1, −23.2 ± 1.5 and −25.0 ± 2.5 (triplets).
 
 ## Addition: physical interpretation
 
